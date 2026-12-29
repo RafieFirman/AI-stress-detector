@@ -6,7 +6,6 @@ Proyek ini menggabungkan dua model klasifikasi:
 1. **Prediksi tingkat stres** menggunakan data terstruktur seperti durasi tidur, kualitas tidur, aktivitas fisik, detak jantung, jumlah langkah, dan karakteristik pengguna.
 2. **Klasifikasi konteks keluhan** menggunakan teks singkat yang ditulis pengguna, misalnya persoalan akademik, pekerjaan, keluarga, atau kesehatan.
 
-> **Catatan penting:** Proyek ini merupakan demonstrasi/pembelajaran machine learning, bukan alat diagnosis medis atau psikologis. Hasil prediksi tidak menggantikan pemeriksaan maupun penilaian tenaga profesional.
 
 ---
 
