@@ -1,0 +1,29 @@
+timestamp,Gender,Occupation,Age,SleepDuration,QualityOfSleep,PhysicalActivity,HeartRate,DailySteps,BMI,Disorder,FreeText,Prediction,Confidence
+2025-11-25T08:51:09.481078,Laki-Laki,Software Engineer/IT,19,5.0,5,180,120,6750,Obesitas,None,beban kuliah,High,0.79
+2025-11-25T08:57:18.987862,Laki-Laki,Engineer,19,4.0,6,75,120,6750,Obesitas,Insomnia,Beban kuliah serta menjadi asisten dosen,High,0.76
+2025-11-25T09:01:06.339840,Laki-Laki,Dokter/Tenaga kesehatan,25,3.0,5,500,125,10000,Normal,None,keadaan ekonomi memburuk,High,0.855
+2025-11-25T10:08:23.741179,Laki-Laki,Software Engineer/IT,20,8.0,7,150,140,5000,Obesitas,None,"terlalu banyak pikiran, sehingga menumpuk menjadi beban",Medium,0.51
+2025-11-25T10:21:07.729322,Laki-Laki,Mahasiswa,19,5.0,7,150,120,4000,Obesitas,None,beban pikiran untuk menyeimbangan kesibukan kulia dan menjadi asisten dosen,High,0.67
+2025-11-25T10:22:13.139970,Laki-Laki,Mahasiswa,19,5.0,6,150,120,4000,Obesitas,None,beban perkuliahan dan menjadi asisten praktikum,High,0.775
+2025-11-25T10:24:06.818210,Laki-Laki,Software Engineer/IT,25,6.0,4,120,120,4000,Obesitas,Insomnia,keadaan rumah tangga,High,0.88
+2025-11-25T10:30:46.293546,Laki-Laki,Pelajar,15,8.0,8,180,120,7000,Gemuk,None,,Medium,0.625
+2025-11-25T10:33:23.781651,Laki-Laki,Lainnya,15,9.0,9,180,90,4900,Normal,None,,Medium,0.655
+2025-11-25T10:38:42.353465,Laki-Laki,Sopir,40,4.0,2,480,100,8000,Gemuk,None,kerja terlalu lama,Tinggi,0.895
+2025-11-25T10:42:13.125662,Perempuan,Mahasiswa,20,8.0,10,163,98,7000,Normal,None,,Sedang,0.64
+2025-11-25T10:45:37.792412,Perempuan,Lainnya,25,8.0,8,160,80,5000,Normal,None,,Sedang,0.695
+2025-11-25T10:49:02.123048,Laki-Laki,Software Engineer/IT,28,4.0,4,40,104,4500,Gemuk,Insomnia,lelah bekerja dan membosankan,High,0.99
+2025-11-25T10:52:28.096131,Laki-Laki,Engineer,35,6.0,5,360,100,12000,Gemuk,Insomnia,pekerjaan membosankan,Tinggi,0.555
+2025-11-25T12:59:01.997758,Laki-Laki,Mahasiswa,19,5.0,5,120,120,6000,Normal,Insomnia,tugas kuliah sangat banyak,Tinggi,0.86
+2025-11-25T13:02:04.217351,Laki-Laki,Mahasiswa,19,5.0,5,120,120,6000,Normal,Insomnia,tugas kuliah banyak,Tinggi,0.86
+2025-11-25T13:06:43.559392,Perempuan,Sopir,21,4.0,5,1200,89,10000,Normal,None,Dibully atasan dan teman kantor,Tinggi,0.525
+2025-11-25T22:45:06.658901,Laki-Laki,Mahasiswa,20,8.0,4,2100,90,2000,Kurus,None,bosan tidur,Sedang,0.46
+2025-11-25T22:49:10.524084,Laki-Laki,Pelajar,16,8.0,9,210,80,6500,Normal,None,,Rendah,0.995
+2025-12-04T16:35:37.464759,Laki-Laki,Software Engineer/IT,25,6.0,4,3600,85,3500,Obesitas,Insomnia,bekerja dan ngoding sangat melelahkan,Tinggi,0.405
+2025-12-04T16:36:55.880839,Laki-Laki,Mahasiswa,19,8.0,10,5000,80,7000,Gemuk,None,,Sedang,0.57
+2025-12-07T21:20:47.406075,Perempuan,Mahasiswa,18,8.0,9,3600,85,6000,Normal,None,,Sedang,0.52
+2025-12-07T21:22:34.666552,Perempuan,Tidak Bekerja,40,8.0,10,140,78,6000,Normal,Insomnia,,Rendah,0.97
+2025-12-08T21:39:20.180824,Laki-Laki,Tidak Bekerja,18,7.0,8,150,80,5000,Gemuk,None,,Rendah,0.975
+2025-12-08T21:41:06.083364,Laki-Laki,Mahasiswa,20,5.0,6,150,85,5000,Gemuk,None,tugas yang menumpuk,Sedang,0.745
+2025-12-09T11:17:13.141389,Perempuan,Mahasiswa,20,5.0,6,188,85,6000,Normal,None,,Sedang,0.775
+2025-12-09T11:18:36.251850,Perempuan,Dokter/Tenaga kesehatan,20,5.0,6,188,85,6000,Normal,None,,Sedang,0.785
+2025-12-09T11:29:12.502667,Laki-Laki,Sopir,24,1.0,3,720,60,1000,Obesitas,Insomnia,,Tinggi,0.735

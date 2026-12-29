@@ -1,0 +1,701 @@
+Gender,Occupation,Age,SleepDuration,QualityOfSleep,PhysicalActivity,HeartRate,DailySteps,BMI,Disorder,StressLevel
+Perempuan,Akuntan,41,5.799307893757772,8,106,75,8578,Obesitas,None,Rendah
+Perempuan,Guru,24,7.0870119662204445,7,357,88,11611,Obesitas,None,Rendah
+Perempuan,Sopir,25,6.241962271566035,9,138,81,2474,Obesitas,None,Rendah
+Laki-Laki,Engineer,33,3.7693758042737615,5,83,104,6202,Kurus,None,Tinggi
+Perempuan,Pekerja Swasta,28,4.9759523458429165,4,152,81,7363,Gemuk,Insomnia,Tinggi
+Perempuan,Guru,36,7.807481250405654,8,305,81,7955,Normal,Insomnia,Rendah
+Perempuan,Software Engineer/IT,43,4.237451160881255,5,37,91,3161,Normal,Restless Leg Syndrome,Tinggi
+Perempuan,Guru,35,6.977175112282211,8,351,89,6337,Normal,None,Rendah
+Laki-Laki,Pekerja Swasta,49,5.441038446005052,3,114,77,6064,Obesitas,Sleep Apnea,Tinggi
+Laki-Laki,Pelajar,16,7.449352216122781,9,265,75,8618,Gemuk,None,Rendah
+Perempuan,Pelajar,15,6.6135506989058825,6,77,71,3200,Kurus,None,Rendah
+Laki-Laki,Akuntan,44,6.238870344513536,7,107,69,5731,Gemuk,None,Rendah
+Laki-Laki,Pelajar,15,7.12547242254287,6,54,87,7493,Gemuk,None,Rendah
+Perempuan,Tidak Bekerja,58,6.219392220855388,9,254,83,3863,Kurus,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,54,5.538120358806678,8,220,68,8279,Normal,None,Rendah
+Perempuan,Mahasiswa,18,4.47750738352997,3,111,104,6060,Obesitas,None,Tinggi
+Laki-Laki,Dokter/Tenaga kesehatan,54,5.024735566950945,5,141,89,6302,Kurus,None,Sedang
+Laki-Laki,Lainnya,29,7.475707297030479,6,52,71,3709,Normal,None,Rendah
+Laki-Laki,Sopir,25,5.65728548347323,8,108,86,5743,Obesitas,None,Rendah
+Laki-Laki,Pelajar,13,6.077950457700543,7,101,76,6581,Kurus,None,Rendah
+Perempuan,Sopir,41,5.935621949199033,8,178,83,3661,Normal,Insomnia,Rendah
+Laki-Laki,Software Engineer/IT,44,5.575921868035783,9,74,75,6255,Normal,Insomnia,Sedang
+Laki-Laki,Guru,26,8.064684775290369,8,339,80,6608,Normal,Insomnia,Rendah
+Laki-Laki,Engineer,41,6.413860602793522,9,78,68,4369,Obesitas,None,Rendah
+Laki-Laki,Akuntan,41,6.67088399333238,8,101,72,7736,Kurus,None,Rendah
+Perempuan,Mahasiswa,23,5.793603020572104,8,271,74,8730,Normal,Insomnia,Sedang
+Laki-Laki,Pekerja Swasta,41,5.353265088894895,6,353,76,10548,Gemuk,None,Rendah
+Perempuan,Pekerja Swasta,30,6.966170472679074,8,246,80,8255,Normal,None,Rendah
+Perempuan,Guru,22,6.187977750579358,9,203,84,6253,Kurus,Sleep Apnea,Rendah
+Laki-Laki,Engineer,46,5.4858029577288026,3,37,78,7433,Obesitas,None,Sedang
+Perempuan,Pekerja Swasta,25,5.9227864967954105,6,234,67,10496,Obesitas,Narcolepsy,Rendah
+Laki-Laki,Lainnya,38,7.508376143368206,8,71,78,4693,Gemuk,None,Rendah
+Perempuan,Software Engineer/IT,29,6.267505576549307,7,116,79,3959,Kurus,None,Rendah
+Perempuan,Engineer,25,5.730368002953597,8,83,81,3016,Kurus,None,Rendah
+Laki-Laki,Sopir,30,5.87586761111834,6,144,67,2699,Kurus,None,Rendah
+Perempuan,Sopir,47,6.740340817947739,6,116,82,3816,Normal,Restless Leg Syndrome,Rendah
+Perempuan,Engineer,29,4.38182402174,5,46,89,4409,Kurus,Narcolepsy,Tinggi
+Perempuan,Pekerja Swasta,32,8.050642545331932,7,275,71,11596,Gemuk,Insomnia,Rendah
+Perempuan,Mahasiswa,17,4.713639091965021,5,106,83,7780,Obesitas,Insomnia,Tinggi
+Laki-Laki,Engineer,44,5.4562771780375785,5,111,66,7929,Normal,None,Sedang
+Laki-Laki,Engineer,46,5.419866973071678,3,71,74,7933,Obesitas,Narcolepsy,Tinggi
+Perempuan,Sopir,25,6.140907368071322,9,102,76,5691,Normal,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,54,7.0151552714602605,9,193,77,7465,Gemuk,None,Rendah
+Laki-Laki,Pelajar,15,7.37052712008621,9,107,87,4369,Normal,Sleep Apnea,Rendah
+Perempuan,Akuntan,30,6.468395009821973,7,20,79,5849,Obesitas,Insomnia,Rendah
+Perempuan,Pekerja Swasta,29,6.94148166958737,6,371,71,10799,Kurus,None,Rendah
+Laki-Laki,Akuntan,24,6.142332737093311,6,105,89,6356,Gemuk,Insomnia,Rendah
+Laki-Laki,Pelajar,16,5.648072240063183,6,253,80,5265,Gemuk,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,25,6.990489725566562,7,59,86,5849,Normal,Insomnia,Sedang
+Perempuan,Engineer,47,4.9012747018348435,6,20,103,4348,Obesitas,None,Sedang
+Perempuan,Akuntan,23,6.862821876491017,8,103,88,4931,Kurus,Restless Leg Syndrome,Rendah
+Laki-Laki,Pelajar,17,6.453217762824416,8,220,69,8387,Obesitas,Restless Leg Syndrome,Rendah
+Laki-Laki,Tidak Bekerja,59,7.052892680961529,6,139,72,4625,Kurus,Narcolepsy,Rendah
+Laki-Laki,Akuntan,25,6.239570432161465,7,94,88,3728,Obesitas,None,Rendah
+Laki-Laki,Tidak Bekerja,53,7.472564244610935,6,148,80,4571,Obesitas,Restless Leg Syndrome,Rendah
+Laki-Laki,Guru,44,7.349333238890118,7,323,69,9851,Gemuk,None,Rendah
+Laki-Laki,Pekerja Swasta,24,7.974930926438896,7,286,83,11731,Gemuk,Sleep Apnea,Rendah
+Perempuan,Pekerja Swasta,28,6.818903457469483,9,305,84,10946,Kurus,None,Rendah
+Laki-Laki,Sopir,27,7.123541781691516,6,102,87,3167,Kurus,None,Rendah
+Laki-Laki,Tidak Bekerja,55,8.728884669302499,7,272,69,8334,Normal,None,Rendah
+Laki-Laki,Pekerja Swasta,31,6.881065328283495,7,106,78,11772,Normal,Insomnia,Rendah
+Perempuan,Lainnya,18,6.874457392220431,6,78,69,8541,Kurus,None,Rendah
+Laki-Laki,Pelajar,16,7.060894530383413,6,181,68,6141,Kurus,None,Rendah
+Laki-Laki,Software Engineer/IT,28,5.150220034920949,5,93,83,7134,Kurus,None,Sedang
+Laki-Laki,Mahasiswa,20,6.57212617520868,9,110,73,4958,Obesitas,None,Rendah
+Perempuan,Pekerja Swasta,49,7.224477759003262,6,216,70,8105,Kurus,Sleep Apnea,Rendah
+Laki-Laki,Sopir,40,6.224092481810417,6,196,84,5512,Kurus,None,Rendah
+Laki-Laki,Pelajar,17,6.811333160703615,7,167,67,5703,Obesitas,None,Rendah
+Perempuan,Tidak Bekerja,48,6.671045067154628,9,205,85,8127,Normal,Insomnia,Rendah
+Laki-Laki,Guru,47,6.259455786875373,9,277,69,10136,Normal,Insomnia,Rendah
+Perempuan,Pelajar,13,7.655381454367445,9,289,77,4581,Normal,Sleep Apnea,Rendah
+Perempuan,Engineer,26,4.838477075470077,5,44,81,3009,Gemuk,None,Sedang
+Perempuan,Sopir,47,7.399596647852733,7,60,85,5353,Gemuk,Restless Leg Syndrome,Rendah
+Perempuan,Lainnya,29,6.397314778167676,6,147,73,3510,Gemuk,Insomnia,Rendah
+Laki-Laki,Software Engineer/IT,49,5.304194959774546,3,72,69,7809,Kurus,None,Sedang
+Laki-Laki,Pekerja Swasta,35,6.842282534388268,6,150,77,6716,Kurus,Insomnia,Rendah
+Laki-Laki,Guru,23,6.054896228975858,7,349,66,10533,Normal,None,Rendah
+Laki-Laki,Pelajar,16,6.526522008112165,6,271,89,7719,Gemuk,None,Rendah
+Laki-Laki,Sopir,45,7.149623078833082,8,87,82,4145,Gemuk,None,Rendah
+Laki-Laki,Engineer,23,5.720169370152758,9,57,65,4358,Normal,Restless Leg Syndrome,Sedang
+Laki-Laki,Engineer,38,5.28822539309205,6,103,88,7164,Normal,None,Sedang
+Perempuan,Lainnya,59,7.516764886726694,9,252,83,3760,Gemuk,None,Rendah
+Laki-Laki,Lainnya,32,5.808873285637599,9,74,67,4887,Obesitas,None,Rendah
+Perempuan,Mahasiswa,21,5.690138619938635,7,100,83,8124,Kurus,Narcolepsy,Sedang
+Perempuan,Software Engineer/IT,42,6.646341171498349,9,109,78,5593,Kurus,Insomnia,Sedang
+Perempuan,Lainnya,25,8.943473115057156,7,298,79,8240,Normal,None,Rendah
+Perempuan,Lainnya,33,7.5662188381404585,6,148,84,5766,Normal,None,Rendah
+Laki-Laki,Tidak Bekerja,44,6.241672649718003,8,127,88,3364,Obesitas,Sleep Apnea,Rendah
+Laki-Laki,Engineer,28,5.9934792506737145,8,37,70,4906,Gemuk,Insomnia,Sedang
+Perempuan,Sopir,52,6.471036831418021,7,88,89,3296,Normal,Insomnia,Rendah
+Perempuan,Pekerja Swasta,38,6.485194615138833,7,166,73,8156,Gemuk,None,Rendah
+Perempuan,Software Engineer/IT,23,3.6114403830798567,5,27,87,5472,Normal,Narcolepsy,Tinggi
+Perempuan,Mahasiswa,19,4.1811459409446865,4,70,85,4605,Normal,Insomnia,Tinggi
+Laki-Laki,Lainnya,46,7.306672313021513,8,201,87,4160,Gemuk,Sleep Apnea,Rendah
+Perempuan,Guru,26,7.1512279420848275,9,233,86,8928,Gemuk,None,Rendah
+Laki-Laki,Pekerja Swasta,23,6.723582050753751,8,302,72,11554,Normal,None,Rendah
+Perempuan,Tidak Bekerja,20,7.051781614808038,6,189,79,5048,Normal,None,Rendah
+Perempuan,Sopir,54,3.5,5,149,92,4026,Normal,None,Tinggi
+Laki-Laki,Guru,31,8.59730734115865,7,112,72,9713,Kurus,Sleep Apnea,Rendah
+Laki-Laki,Pekerja Swasta,38,8.585592914916441,6,137,87,9490,Kurus,Narcolepsy,Rendah
+Perempuan,Mahasiswa,22,4.893275236084998,3,89,101,6643,Gemuk,None,Tinggi
+Laki-Laki,Pekerja Swasta,26,5.682343534965019,7,385,67,10820,Gemuk,Insomnia,Rendah
+Perempuan,Tidak Bekerja,20,7.53822116553763,7,89,72,4318,Gemuk,None,Rendah
+Laki-Laki,Software Engineer/IT,22,3.9341782754979207,5,82,94,3992,Gemuk,Insomnia,Tinggi
+Laki-Laki,Akuntan,23,7.60316973783369,8,58,83,3197,Gemuk,None,Rendah
+Perempuan,Guru,31,6.886058401300453,9,114,79,11788,Gemuk,None,Rendah
+Laki-Laki,Lainnya,52,7.673070000122354,6,245,86,4857,Normal,None,Rendah
+Perempuan,Pelajar,17,7.448695744226519,8,96,68,8996,Gemuk,Insomnia,Rendah
+Laki-Laki,Guru,26,4.48436188275409,3,229,98,7955,Gemuk,None,Tinggi
+Laki-Laki,Sopir,44,5.614461760032089,8,123,72,4597,Gemuk,Insomnia,Rendah
+Perempuan,Tidak Bekerja,59,7.051971763687838,7,259,89,4639,Obesitas,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,40,4.399608762161298,6,182,103,6876,Kurus,None,Sedang
+Laki-Laki,Tidak Bekerja,25,8.233867963975458,9,90,86,8526,Kurus,Insomnia,Rendah
+Laki-Laki,Tidak Bekerja,52,6.3399058912119335,7,264,89,6072,Gemuk,None,Rendah
+Laki-Laki,Guru,36,6.270721856316902,6,301,84,10212,Gemuk,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,49,5.193279313686765,4,124,70,3385,Normal,None,Sedang
+Perempuan,Lainnya,33,6.40086809676324,8,228,86,7759,Normal,None,Rendah
+Perempuan,Sopir,48,6.082655959445032,6,78,75,2661,Kurus,Insomnia,Rendah
+Laki-Laki,Pelajar,13,6.080800486257261,6,153,81,7422,Normal,None,Rendah
+Laki-Laki,Akuntan,40,6.651917907755273,8,75,83,6389,Kurus,Insomnia,Rendah
+Laki-Laki,Guru,40,8.049724042136258,9,212,82,9293,Obesitas,None,Rendah
+Laki-Laki,Pelajar,17,4.406583778655564,5,152,82,7895,Normal,Insomnia,Tinggi
+Perempuan,Mahasiswa,20,6.27776267696635,8,265,87,5490,Normal,None,Rendah
+Perempuan,Pekerja Swasta,36,4.843108792322018,3,166,98,9675,Gemuk,Insomnia,Tinggi
+Perempuan,Guru,35,7.924824787470094,9,264,86,11005,Normal,Insomnia,Rendah
+Laki-Laki,Akuntan,31,7.178292128466069,8,52,87,6156,Gemuk,Sleep Apnea,Rendah
+Perempuan,Dokter/Tenaga kesehatan,53,6.039221615365521,8,246,84,6594,Gemuk,Insomnia,Sedang
+Perempuan,Akuntan,44,6.63358807720131,9,39,69,3804,Kurus,None,Rendah
+Perempuan,Mahasiswa,21,5.468813973762095,4,157,88,7688,Gemuk,None,Sedang
+Laki-Laki,Akuntan,38,6.712958199316646,7,100,78,7616,Kurus,None,Rendah
+Laki-Laki,Akuntan,30,6.953778894315148,9,45,77,5657,Normal,Insomnia,Rendah
+Laki-Laki,Mahasiswa,24,5.152813330917857,3,91,68,3040,Kurus,Insomnia,Tinggi
+Perempuan,Pekerja Swasta,27,6.377767051824558,7,126,89,6645,Obesitas,None,Rendah
+Perempuan,Pekerja Swasta,42,7.274243671368611,8,272,81,8969,Normal,None,Rendah
+Perempuan,Mahasiswa,20,5.417766263495682,3,198,75,8415,Kurus,None,Sedang
+Perempuan,Lainnya,55,6.599712675045974,9,276,86,7193,Normal,Restless Leg Syndrome,Rendah
+Laki-Laki,Software Engineer/IT,26,3.8961705275398124,5,39,98,4762,Normal,None,Tinggi
+Perempuan,Lainnya,59,6.688495419133496,7,250,66,4524,Kurus,Narcolepsy,Rendah
+Perempuan,Pelajar,13,7.491184942725113,6,88,67,7226,Obesitas,Sleep Apnea,Rendah
+Laki-Laki,Engineer,27,6.580990581713633,7,31,83,4636,Kurus,Sleep Apnea,Sedang
+Laki-Laki,Pelajar,14,6.995757115124205,9,111,80,3215,Kurus,None,Rendah
+Laki-Laki,Pelajar,17,8.551284156344916,7,257,70,8319,Obesitas,Insomnia,Rendah
+Perempuan,Lainnya,42,6.9304436733030625,9,59,80,7806,Kurus,None,Rendah
+Laki-Laki,Software Engineer/IT,47,4.994013586033526,5,33,94,3628,Obesitas,None,Tinggi
+Perempuan,Guru,39,8.021171096797,8,202,81,7182,Obesitas,Restless Leg Syndrome,Rendah
+Laki-Laki,Mahasiswa,19,5.012450180780078,3,220,72,7278,Gemuk,None,Sedang
+Perempuan,Guru,38,8.638156780442666,6,309,65,10111,Normal,None,Rendah
+Laki-Laki,Mahasiswa,23,5.688140084183671,8,219,66,5461,Kurus,Sleep Apnea,Sedang
+Laki-Laki,Mahasiswa,24,7.378163714587506,9,288,89,7361,Gemuk,Sleep Apnea,Sedang
+Perempuan,Dokter/Tenaga kesehatan,29,4.7797032447439785,3,271,96,5050,Normal,None,Tinggi
+Laki-Laki,Mahasiswa,20,5.83376487482547,9,242,85,5632,Obesitas,Insomnia,Sedang
+Perempuan,Dokter/Tenaga kesehatan,36,6.591175856581955,8,299,69,5108,Normal,Insomnia,Sedang
+Perempuan,Akuntan,45,7.019146164927109,7,96,66,7867,Kurus,Insomnia,Rendah
+Laki-Laki,Software Engineer/IT,42,6.042478221292955,8,93,75,7321,Kurus,Restless Leg Syndrome,Sedang
+Perempuan,Tidak Bekerja,19,7.2217071440343705,7,96,87,5736,Normal,None,Rendah
+Laki-Laki,Pelajar,17,7.257370799742917,8,283,67,5737,Obesitas,None,Rendah
+Perempuan,Engineer,24,4.735831410936175,5,108,88,7675,Gemuk,None,Sedang
+Perempuan,Pekerja Swasta,45,6.1667419433661985,8,222,73,7218,Normal,None,Rendah
+Laki-Laki,Pekerja Swasta,36,7.392689845405547,8,325,88,6974,Kurus,Sleep Apnea,Rendah
+Laki-Laki,Tidak Bekerja,34,8.609184084889714,7,86,80,6020,Kurus,None,Rendah
+Perempuan,Mahasiswa,24,5.334617355795432,5,235,67,4591,Gemuk,None,Sedang
+Laki-Laki,Pelajar,15,7.727426078392247,9,217,65,4704,Kurus,Narcolepsy,Rendah
+Laki-Laki,Sopir,34,6.317805169201884,9,56,69,5818,Gemuk,None,Rendah
+Laki-Laki,Akuntan,31,6.233435106755824,7,51,75,6508,Normal,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,26,5.322995858347854,5,243,77,6117,Kurus,Narcolepsy,Tinggi
+Laki-Laki,Guru,23,7.950606676346569,9,262,80,11445,Normal,Insomnia,Rendah
+Perempuan,Pekerja Swasta,23,7.888083749695819,7,136,86,11315,Normal,Insomnia,Rendah
+Perempuan,Dokter/Tenaga kesehatan,51,4.146804601549108,6,66,91,3917,Kurus,None,Sedang
+Perempuan,Software Engineer/IT,47,6.91632157094569,9,95,71,3028,Gemuk,Sleep Apnea,Sedang
+Perempuan,Engineer,32,4.70810057882929,4,106,81,4453,Kurus,None,Sedang
+Perempuan,Engineer,34,5.371161818087762,3,48,75,4823,Obesitas,Sleep Apnea,Tinggi
+Perempuan,Software Engineer/IT,32,6.23273097229712,8,86,81,6453,Kurus,Insomnia,Sedang
+Laki-Laki,Sopir,39,7.846636996047666,7,196,89,5524,Normal,None,Rendah
+Perempuan,Software Engineer/IT,36,4.443932186939078,4,80,82,4855,Obesitas,None,Sedang
+Perempuan,Mahasiswa,23,7.31243696629938,9,223,89,8776,Gemuk,Sleep Apnea,Sedang
+Perempuan,Lainnya,23,5.309227665072359,5,142,76,3692,Gemuk,None,Sedang
+Perempuan,Dokter/Tenaga kesehatan,38,6.610490199638113,9,277,73,8797,Gemuk,Insomnia,Sedang
+Laki-Laki,Software Engineer/IT,43,6.500831072003568,6,21,88,3583,Kurus,Narcolepsy,Sedang
+Laki-Laki,Guru,42,6.644268609172774,7,194,70,7567,Kurus,None,Rendah
+Laki-Laki,Software Engineer/IT,30,4.7494722479197815,6,30,101,6762,Obesitas,Insomnia,Tinggi
+Perempuan,Pekerja Swasta,35,6.796757714818488,7,191,84,8720,Normal,None,Rendah
+Laki-Laki,Pelajar,14,5.757471779726711,6,82,73,7044,Obesitas,Sleep Apnea,Rendah
+Perempuan,Tidak Bekerja,38,7.3689044911415404,8,275,74,3886,Gemuk,None,Rendah
+Perempuan,Engineer,48,4.516986681710997,4,28,85,6144,Kurus,Sleep Apnea,Tinggi
+Laki-Laki,Mahasiswa,20,5.6146105211069415,7,133,79,3250,Obesitas,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,30,5.8451560642858285,7,71,67,7904,Gemuk,Insomnia,Sedang
+Perempuan,Mahasiswa,22,6.685772201988518,6,94,83,5169,Obesitas,Narcolepsy,Sedang
+Laki-Laki,Guru,44,7.767574538932367,6,282,83,9665,Normal,Sleep Apnea,Rendah
+Laki-Laki,Sopir,48,6.0380034781682,7,84,86,3982,Obesitas,Insomnia,Rendah
+Perempuan,Pelajar,17,6.908028194046435,8,235,88,3403,Obesitas,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,52,4.0505545108836225,3,147,83,5625,Normal,None,Sedang
+Laki-Laki,Akuntan,31,8.601563392277122,8,77,86,7732,Normal,Insomnia,Rendah
+Perempuan,Guru,42,6.236993568641424,9,199,80,10573,Normal,Insomnia,Rendah
+Perempuan,Mahasiswa,23,5.616642826749927,6,118,70,6052,Obesitas,None,Rendah
+Laki-Laki,Guru,28,7.833889130334893,7,244,89,8040,Kurus,Restless Leg Syndrome,Rendah
+Perempuan,Sopir,25,4.2602862212219,6,94,102,5374,Gemuk,Insomnia,Tinggi
+Perempuan,Software Engineer/IT,35,4.826957427926375,6,113,88,4280,Gemuk,None,Sedang
+Laki-Laki,Pelajar,13,5.0430333007369,6,167,84,4307,Gemuk,Sleep Apnea,Sedang
+Laki-Laki,Sopir,36,7.214509285305348,9,105,79,3742,Kurus,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,42,5.228381911801676,4,179,73,4316,Kurus,None,Sedang
+Perempuan,Akuntan,24,7.459376069494021,6,52,81,4229,Kurus,None,Rendah
+Laki-Laki,Mahasiswa,24,5.235426735913134,5,92,66,7312,Gemuk,None,Sedang
+Perempuan,Guru,36,4.890599652750064,4,250,92,10403,Obesitas,None,Tinggi
+Perempuan,Akuntan,29,7.06369417470676,7,104,65,4014,Normal,None,Rendah
+Perempuan,Sopir,39,6.547215938057004,8,168,75,3993,Kurus,Sleep Apnea,Rendah
+Laki-Laki,Tidak Bekerja,24,5.974556175323568,8,281,81,7683,Normal,Insomnia,Rendah
+Perempuan,Dokter/Tenaga kesehatan,25,5.794422968786896,7,102,80,8188,Obesitas,None,Rendah
+Perempuan,Mahasiswa,18,5.412829324658051,6,247,73,6232,Kurus,None,Sedang
+Laki-Laki,Pekerja Swasta,42,8.252340142152782,9,197,70,10589,Normal,None,Rendah
+Laki-Laki,Mahasiswa,18,5.662827441211184,6,282,87,3850,Obesitas,None,Rendah
+Laki-Laki,Software Engineer/IT,28,4.277581933250898,3,38,104,4440,Gemuk,Insomnia,Tinggi
+Laki-Laki,Software Engineer/IT,47,3.9850074275295535,5,118,87,5889,Gemuk,None,Sedang
+Perempuan,Sopir,50,4.369326632584736,6,64,90,2943,Normal,None,Rendah
+Laki-Laki,Lainnya,59,6.953873874411397,6,70,87,4014,Obesitas,None,Rendah
+Perempuan,Pekerja Swasta,25,6.629992980993972,7,151,78,9610,Gemuk,None,Rendah
+Perempuan,Guru,37,7.297765948796432,7,257,82,10097,Normal,Insomnia,Rendah
+Perempuan,Pekerja Swasta,32,6.3137100351762605,8,340,74,6444,Obesitas,Insomnia,Rendah
+Perempuan,Dokter/Tenaga kesehatan,46,5.710832566530811,8,103,65,8291,Gemuk,Sleep Apnea,Sedang
+Perempuan,Lainnya,29,7.885538056103533,7,269,73,6097,Obesitas,Insomnia,Rendah
+Laki-Laki,Tidak Bekerja,58,7.145574397292176,9,201,80,4072,Obesitas,Insomnia,Rendah
+Laki-Laki,Mahasiswa,24,5.064040257366377,4,138,82,8010,Gemuk,None,Sedang
+Laki-Laki,Mahasiswa,21,6.298193658138987,8,98,67,6179,Kurus,None,Rendah
+Laki-Laki,Pelajar,17,7.902125993863528,9,60,74,3968,Kurus,Restless Leg Syndrome,Rendah
+Perempuan,Pekerja Swasta,23,8.261056906069141,9,390,71,9729,Kurus,None,Rendah
+Laki-Laki,Akuntan,30,7.312084771266748,8,55,72,8860,Kurus,None,Rendah
+Laki-Laki,Guru,22,8.265556960815683,8,169,73,9046,Obesitas,Sleep Apnea,Rendah
+Perempuan,Mahasiswa,20,4.802545359594887,3,57,85,4735,Obesitas,None,Sedang
+Perempuan,Tidak Bekerja,19,7.4312357583553,7,119,66,5774,Kurus,Restless Leg Syndrome,Rendah
+Laki-Laki,Engineer,23,3.739105220120914,4,63,83,4868,Kurus,None,Sedang
+Laki-Laki,Akuntan,37,6.233963997930177,7,81,89,5102,Obesitas,None,Rendah
+Perempuan,Guru,41,4.697984548250035,5,214,87,10725,Obesitas,None,Sedang
+Perempuan,Pelajar,13,6.350632484385202,7,198,84,7037,Gemuk,Insomnia,Rendah
+Laki-Laki,Pelajar,17,7.253362441591183,7,191,68,7576,Normal,Insomnia,Rendah
+Perempuan,Pekerja Swasta,42,7.324156363985656,7,348,73,8496,Normal,Narcolepsy,Rendah
+Laki-Laki,Akuntan,47,7.149720744077867,8,41,75,5190,Obesitas,None,Rendah
+Laki-Laki,Tidak Bekerja,28,9.043699565689511,8,98,74,5725,Normal,None,Rendah
+Laki-Laki,Guru,31,7.040653082664712,9,106,84,6072,Normal,Narcolepsy,Rendah
+Perempuan,Lainnya,18,7.089528025576412,8,259,78,8907,Kurus,None,Rendah
+Perempuan,Mahasiswa,17,3.7246821712211617,5,63,80,4133,Kurus,None,Sedang
+Perempuan,Dokter/Tenaga kesehatan,27,5.125399069005731,5,218,70,4048,Obesitas,None,Sedang
+Perempuan,Sopir,26,4.418742429080519,3,61,92,2542,Kurus,None,Tinggi
+Perempuan,Software Engineer/IT,32,5.328888140264103,4,21,87,8636,Kurus,None,Sedang
+Perempuan,Mahasiswa,22,4.849080778058926,3,205,93,3882,Obesitas,Insomnia,Tinggi
+Perempuan,Pelajar,16,6.430161959330734,9,152,72,5148,Kurus,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,28,3.5,5,278,99,8693,Gemuk,None,Tinggi
+Laki-Laki,Lainnya,44,7.640887920115346,7,63,71,4764,Normal,Restless Leg Syndrome,Rendah
+Laki-Laki,Akuntan,23,6.590595282332001,7,98,85,8542,Kurus,None,Rendah
+Laki-Laki,Tidak Bekerja,37,5.8581698516380145,6,131,69,7268,Gemuk,Sleep Apnea,Rendah
+Perempuan,Pelajar,16,6.79089567967798,9,232,85,5557,Obesitas,Insomnia,Rendah
+Perempuan,Mahasiswa,24,7.074737139291782,8,282,84,6493,Kurus,Restless Leg Syndrome,Sedang
+Laki-Laki,Pelajar,13,7.062304930890625,6,178,66,3571,Normal,Sleep Apnea,Rendah
+Laki-Laki,Mahasiswa,18,4.715454428956975,6,237,87,3788,Normal,None,Sedang
+Laki-Laki,Guru,48,5.441520277933914,3,272,83,11535,Kurus,None,Sedang
+Perempuan,Guru,34,6.551845472779407,9,186,75,9456,Gemuk,Sleep Apnea,Rendah
+Laki-Laki,Guru,38,5.587586339423273,8,310,71,8546,Normal,Insomnia,Rendah
+Laki-Laki,Sopir,29,5.028385961489349,4,145,72,3343,Obesitas,None,Sedang
+Perempuan,Pelajar,13,6.609797523004106,6,171,87,7285,Kurus,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,36,5.206079312676032,5,281,66,5421,Gemuk,None,Sedang
+Perempuan,Mahasiswa,19,4.6367700333174335,6,108,93,6697,Obesitas,None,Sedang
+Perempuan,Sopir,36,6.201700559916547,9,162,88,5988,Normal,Insomnia,Rendah
+Perempuan,Akuntan,28,7.553806433022535,6,27,78,3646,Gemuk,Insomnia,Rendah
+Perempuan,Software Engineer/IT,43,4.64908371515226,5,108,101,6868,Kurus,None,Tinggi
+Perempuan,Sopir,39,4.80390276817562,6,71,90,4468,Gemuk,None,Rendah
+Laki-Laki,Software Engineer/IT,40,5.26820887615506,5,48,71,4304,Obesitas,None,Sedang
+Perempuan,Tidak Bekerja,32,7.3369794501803405,8,242,68,8602,Normal,None,Rendah
+Laki-Laki,Lainnya,41,7.492578322145898,7,198,78,8850,Obesitas,Insomnia,Rendah
+Laki-Laki,Pekerja Swasta,41,7.877205456622174,7,153,76,8256,Normal,Sleep Apnea,Rendah
+Perempuan,Sopir,49,6.0830805142820505,9,124,80,3778,Obesitas,None,Rendah
+Laki-Laki,Engineer,26,5.069927184439849,6,39,74,4013,Normal,None,Sedang
+Perempuan,Sopir,46,5.058410482649355,6,152,85,4249,Obesitas,None,Rendah
+Perempuan,Pekerja Swasta,34,6.9630048591899545,9,320,78,9586,Normal,Sleep Apnea,Rendah
+Perempuan,Akuntan,41,6.047814078481181,9,43,66,3593,Obesitas,None,Rendah
+Perempuan,Engineer,38,4.50612572810012,6,95,85,8236,Gemuk,None,Sedang
+Perempuan,Dokter/Tenaga kesehatan,54,5.608707506467461,8,162,87,5528,Kurus,Sleep Apnea,Sedang
+Laki-Laki,Lainnya,44,6.970863052591218,6,247,68,3659,Gemuk,None,Rendah
+Laki-Laki,Software Engineer/IT,36,5.761406452954457,7,94,71,7697,Obesitas,None,Rendah
+Perempuan,Tidak Bekerja,19,6.325000822178654,6,158,83,6986,Normal,Insomnia,Rendah
+Perempuan,Engineer,26,5.917151193532659,6,83,69,5003,Obesitas,None,Rendah
+Perempuan,Sopir,28,5.972485094949364,6,73,89,4659,Normal,None,Rendah
+Perempuan,Pekerja Swasta,41,8.39502643700277,9,135,85,7431,Normal,Sleep Apnea,Rendah
+Laki-Laki,Akuntan,24,7.59769717645543,7,99,80,6253,Kurus,None,Rendah
+Perempuan,Software Engineer/IT,33,4.745870753735918,3,64,83,4719,Normal,Sleep Apnea,Tinggi
+Perempuan,Lainnya,37,4.6181837657543525,5,119,94,3671,Obesitas,None,Tinggi
+Laki-Laki,Akuntan,42,7.595640856724945,7,45,76,6959,Kurus,Insomnia,Rendah
+Laki-Laki,Tidak Bekerja,37,7.514838211659645,7,214,88,5352,Kurus,None,Rendah
+Laki-Laki,Pekerja Swasta,30,5.671139519147675,6,277,85,6894,Normal,Insomnia,Rendah
+Laki-Laki,Akuntan,22,5.885760362919442,7,47,75,8800,Kurus,None,Rendah
+Laki-Laki,Mahasiswa,22,5.3493438798783775,4,247,66,6648,Normal,None,Sedang
+Laki-Laki,Software Engineer/IT,37,5.139318817367504,6,70,71,6157,Obesitas,Insomnia,Sedang
+Laki-Laki,Software Engineer/IT,49,5.1866434591619015,5,29,67,4727,Obesitas,None,Sedang
+Perempuan,Akuntan,42,6.365530830036171,7,105,79,5791,Obesitas,None,Rendah
+Perempuan,Lainnya,57,5.942004252567159,9,107,81,7542,Normal,None,Rendah
+Perempuan,Engineer,29,4.69083026766484,5,25,86,4814,Gemuk,None,Sedang
+Perempuan,Engineer,26,4.0870913439174235,5,30,103,6657,Obesitas,Sleep Apnea,Tinggi
+Perempuan,Pekerja Swasta,25,5.950955255567058,6,146,79,8285,Obesitas,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,30,4.400878826507926,6,179,86,7943,Gemuk,None,Sedang
+Perempuan,Mahasiswa,19,4.862794084392997,3,209,95,6690,Normal,Narcolepsy,Tinggi
+Laki-Laki,Software Engineer/IT,40,4.887426344053598,6,28,91,6958,Kurus,None,Sedang
+Laki-Laki,Akuntan,42,7.833860134636495,9,47,70,4529,Obesitas,None,Rendah
+Perempuan,Lainnya,21,8.089107828095752,6,180,65,5243,Normal,None,Rendah
+Laki-Laki,Sopir,27,6.338483843461691,9,183,83,5643,Normal,Narcolepsy,Rendah
+Perempuan,Pekerja Swasta,42,6.534138730874873,9,325,86,7154,Normal,None,Rendah
+Laki-Laki,Sopir,52,5.434715223600918,3,100,79,2337,Gemuk,None,Sedang
+Laki-Laki,Software Engineer/IT,38,4.9714330727180664,3,30,94,3930,Obesitas,Sleep Apnea,Tinggi
+Perempuan,Mahasiswa,18,4.561493911633721,6,173,80,8063,Gemuk,Sleep Apnea,Sedang
+Laki-Laki,Engineer,25,5.703054734752145,7,44,79,8925,Gemuk,Restless Leg Syndrome,Sedang
+Laki-Laki,Pekerja Swasta,42,8.112159710209122,9,138,73,9938,Normal,Sleep Apnea,Rendah
+Perempuan,Engineer,22,4.887468772926231,4,110,102,4466,Normal,Insomnia,Tinggi
+Laki-Laki,Software Engineer/IT,35,5.4126627412222,5,38,78,8626,Obesitas,None,Sedang
+Laki-Laki,Guru,35,7.790537846085179,7,201,87,10757,Normal,None,Rendah
+Laki-Laki,Engineer,24,5.891048384710002,9,64,71,6789,Obesitas,None,Rendah
+Laki-Laki,Akuntan,46,7.353830735611748,9,38,79,7493,Kurus,Insomnia,Rendah
+Perempuan,Dokter/Tenaga kesehatan,32,3.9398361003615467,4,252,100,4762,Normal,Insomnia,Tinggi
+Laki-Laki,Pekerja Swasta,25,7.275472731200226,8,167,72,11717,Gemuk,None,Rendah
+Perempuan,Akuntan,37,7.460874208005347,7,31,67,3778,Kurus,None,Rendah
+Laki-Laki,Sopir,29,5.3506686880796055,6,69,69,3986,Kurus,None,Rendah
+Perempuan,Pekerja Swasta,30,7.677677866804187,9,164,72,6342,Normal,None,Rendah
+Laki-Laki,Pekerja Swasta,40,7.25098475294586,7,192,86,7573,Gemuk,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,47,4.527601611336755,4,125,92,3578,Obesitas,None,Tinggi
+Perempuan,Mahasiswa,19,5.324129258028099,5,154,65,4110,Kurus,None,Sedang
+Laki-Laki,Mahasiswa,17,5.384943014257769,5,185,83,6451,Kurus,None,Sedang
+Perempuan,Pelajar,15,6.3774030388448,9,191,67,4455,Kurus,Insomnia,Rendah
+Laki-Laki,Software Engineer/IT,38,6.167583666458457,6,83,74,8482,Kurus,Sleep Apnea,Sedang
+Laki-Laki,Guru,26,6.2802229158432015,6,140,81,6855,Gemuk,None,Rendah
+Laki-Laki,Akuntan,30,6.742336729884352,8,65,77,7096,Obesitas,Restless Leg Syndrome,Rendah
+Perempuan,Guru,29,6.268752064976195,6,208,76,9311,Gemuk,Insomnia,Rendah
+Laki-Laki,Tidak Bekerja,21,6.9303808981918,7,195,66,8443,Obesitas,Restless Leg Syndrome,Rendah
+Perempuan,Mahasiswa,21,4.808181707874465,5,288,87,8203,Normal,None,Sedang
+Perempuan,Engineer,36,4.878964375018421,3,93,81,4842,Normal,None,Sedang
+Perempuan,Mahasiswa,19,6.504654630111725,7,250,89,8659,Gemuk,Insomnia,Sedang
+Perempuan,Sopir,26,7.282098920958554,7,89,66,3104,Gemuk,None,Rendah
+Laki-Laki,Lainnya,17,6.905182444107002,8,94,79,8476,Gemuk,Insomnia,Rendah
+Perempuan,Pekerja Swasta,44,7.743147855576928,9,198,77,6374,Normal,None,Rendah
+Perempuan,Mahasiswa,24,5.031683421780966,5,244,76,8160,Gemuk,None,Sedang
+Perempuan,Tidak Bekerja,52,7.319154351087134,7,233,69,3006,Kurus,Insomnia,Rendah
+Laki-Laki,Pelajar,16,4.647450508058485,5,206,89,3913,Gemuk,None,Sedang
+Perempuan,Lainnya,27,7.799272125784488,6,185,66,6759,Normal,Insomnia,Rendah
+Laki-Laki,Pelajar,16,5.734934430560122,6,158,82,4399,Gemuk,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,50,4.421483617575323,4,55,94,7340,Normal,Insomnia,Tinggi
+Perempuan,Sopir,34,5.638188660767432,9,150,67,5158,Obesitas,None,Rendah
+Laki-Laki,Pekerja Swasta,38,6.981709603665606,7,208,80,7301,Kurus,None,Rendah
+Laki-Laki,Pelajar,17,6.099873068599357,7,158,86,7916,Gemuk,None,Rendah
+Perempuan,Tidak Bekerja,50,6.090994623282585,6,134,78,3382,Gemuk,Insomnia,Rendah
+Laki-Laki,Akuntan,25,6.241237161573995,8,20,88,8004,Obesitas,None,Rendah
+Perempuan,Engineer,38,4.578330987318606,4,43,98,7260,Obesitas,None,Tinggi
+Laki-Laki,Sopir,41,7.060642930486165,6,167,83,4046,Normal,None,Rendah
+Perempuan,Lainnya,28,6.189323598171732,9,69,73,3557,Kurus,Sleep Apnea,Rendah
+Perempuan,Engineer,40,5.360537835237788,4,67,76,8867,Gemuk,None,Sedang
+Perempuan,Akuntan,47,9.729182563838714,7,107,87,7494,Kurus,None,Rendah
+Laki-Laki,Engineer,39,4.304433280129732,3,70,100,6802,Gemuk,None,Tinggi
+Laki-Laki,Dokter/Tenaga kesehatan,31,6.232644815366708,9,121,83,8442,Gemuk,None,Rendah
+Laki-Laki,Akuntan,37,6.615990518283298,7,115,86,6420,Normal,Sleep Apnea,Rendah
+Perempuan,Tidak Bekerja,58,8.083342923331204,9,243,73,6735,Kurus,None,Rendah
+Laki-Laki,Engineer,40,6.346579262260432,7,27,81,6559,Gemuk,Insomnia,Sedang
+Perempuan,Pelajar,16,7.263538405948569,6,190,72,7743,Kurus,None,Rendah
+Perempuan,Pelajar,16,7.444092420282102,8,243,72,6606,Normal,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,54,6.987555675713967,6,222,66,5092,Normal,None,Rendah
+Perempuan,Mahasiswa,24,5.927680254749367,6,168,66,7545,Gemuk,None,Rendah
+Laki-Laki,Mahasiswa,23,4.025919132525113,6,175,102,4050,Kurus,Sleep Apnea,Tinggi
+Laki-Laki,Akuntan,22,6.118205259884646,6,49,85,5828,Gemuk,None,Rendah
+Perempuan,Pekerja Swasta,46,4.082439059761256,4,153,99,6659,Normal,None,Tinggi
+Laki-Laki,Dokter/Tenaga kesehatan,45,5.447079635802956,6,128,86,8149,Gemuk,None,Sedang
+Laki-Laki,Akuntan,29,6.7769831190272045,7,53,82,7449,Obesitas,None,Rendah
+Laki-Laki,Pelajar,13,5.2078316855997935,5,290,82,6167,Gemuk,None,Sedang
+Laki-Laki,Guru,39,4.933921199957255,6,256,90,10728,Kurus,Restless Leg Syndrome,Sedang
+Laki-Laki,Lainnya,50,6.413853265836934,9,245,68,3818,Normal,None,Rendah
+Perempuan,Guru,33,6.125713738057167,8,317,65,9899,Gemuk,None,Rendah
+Perempuan,Tidak Bekerja,39,7.107556023266391,6,198,75,8220,Gemuk,None,Rendah
+Perempuan,Pelajar,16,5.850151684616761,6,133,83,8842,Kurus,None,Rendah
+Perempuan,Sopir,46,7.058484543530325,9,152,73,3378,Obesitas,None,Rendah
+Laki-Laki,Engineer,33,5.475933720484747,6,50,66,7744,Normal,None,Sedang
+Perempuan,Guru,43,5.60651444685783,6,199,77,7878,Kurus,None,Rendah
+Perempuan,Guru,29,7.947132687764164,9,248,72,10917,Kurus,Insomnia,Rendah
+Laki-Laki,Lainnya,51,7.529056073647422,6,106,81,7213,Obesitas,None,Rendah
+Perempuan,Sopir,34,5.771400084659981,6,180,79,4661,Obesitas,None,Rendah
+Perempuan,Guru,32,5.905085562852339,6,327,70,9904,Obesitas,Narcolepsy,Rendah
+Perempuan,Pelajar,16,6.586074387779323,7,184,85,7760,Gemuk,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,49,5.453787811356184,4,61,80,3719,Kurus,Insomnia,Tinggi
+Perempuan,Akuntan,25,6.956007497933367,6,91,77,6285,Gemuk,Insomnia,Rendah
+Perempuan,Pekerja Swasta,23,7.01955787811765,7,304,79,11243,Obesitas,None,Rendah
+Perempuan,Tidak Bekerja,56,6.818797839466366,8,81,86,3232,Obesitas,Insomnia,Rendah
+Laki-Laki,Akuntan,31,7.007630815146815,6,45,89,8513,Gemuk,Narcolepsy,Rendah
+Perempuan,Sopir,32,4.70187311494537,6,114,96,5758,Normal,None,Sedang
+Laki-Laki,Pekerja Swasta,36,8.220296127120363,8,273,82,8841,Obesitas,Insomnia,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,33,4.428735907081756,4,215,81,5783,Normal,None,Sedang
+Perempuan,Sopir,30,5.844178525670897,7,111,86,4493,Normal,None,Rendah
+Perempuan,Engineer,27,4.160834278039884,5,52,96,6823,Gemuk,None,Tinggi
+Perempuan,Software Engineer/IT,30,5.086678136612468,6,87,67,4275,Gemuk,None,Sedang
+Perempuan,Tidak Bekerja,28,6.4186012296967725,8,264,87,3869,Normal,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,36,4.006109639913145,5,78,81,4296,Obesitas,None,Sedang
+Laki-Laki,Mahasiswa,18,4.786810472764552,6,271,83,7590,Gemuk,Insomnia,Sedang
+Perempuan,Pelajar,15,7.239085056383966,9,137,82,8973,Kurus,None,Rendah
+Laki-Laki,Sopir,34,5.450853022954282,6,153,66,5638,Normal,None,Rendah
+Perempuan,Sopir,51,7.269678839602134,6,142,67,5947,Obesitas,None,Rendah
+Laki-Laki,Pekerja Swasta,43,7.469772774349943,8,228,89,8652,Obesitas,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,45,5.155020661425517,4,212,67,6696,Normal,None,Sedang
+Perempuan,Pelajar,14,5.143703867389245,3,163,65,3153,Gemuk,None,Sedang
+Perempuan,Tidak Bekerja,27,8.249154376440746,6,154,69,4913,Normal,None,Rendah
+Perempuan,Guru,34,6.471905768118479,9,238,88,11042,Normal,None,Rendah
+Perempuan,Engineer,40,4.130755058199347,3,79,86,5038,Kurus,None,Sedang
+Perempuan,Sopir,38,5.872450879622466,8,165,77,2220,Gemuk,Insomnia,Rendah
+Laki-Laki,Akuntan,35,8.160039437222613,9,110,68,3270,Gemuk,None,Rendah
+Perempuan,Guru,48,6.369289482185497,7,123,88,10073,Kurus,None,Rendah
+Perempuan,Pelajar,17,7.661954888295808,9,165,87,5924,Kurus,Sleep Apnea,Rendah
+Laki-Laki,Pekerja Swasta,46,6.215160669673262,7,237,72,11734,Obesitas,Narcolepsy,Rendah
+Laki-Laki,Engineer,40,5.407167925732516,4,66,68,7059,Gemuk,Narcolepsy,Tinggi
+Perempuan,Dokter/Tenaga kesehatan,39,6.486171835337932,7,99,69,4135,Kurus,None,Rendah
+Laki-Laki,Lainnya,52,6.3670337983539635,8,65,88,8141,Obesitas,Restless Leg Syndrome,Rendah
+Laki-Laki,Pelajar,15,8.147632073840713,9,236,66,7349,Obesitas,None,Rendah
+Laki-Laki,Tidak Bekerja,38,6.345902806624204,6,66,68,8679,Gemuk,Insomnia,Rendah
+Perempuan,Sopir,29,6.033327925665802,6,100,68,3104,Normal,None,Rendah
+Laki-Laki,Guru,36,5.939440805165317,9,297,65,7006,Kurus,None,Rendah
+Perempuan,Pekerja Swasta,38,6.4685972522830175,9,344,67,9408,Obesitas,None,Rendah
+Perempuan,Akuntan,22,6.386242341763196,6,86,79,6171,Obesitas,None,Rendah
+Laki-Laki,Mahasiswa,17,5.2517688068867105,6,265,83,7997,Obesitas,None,Sedang
+Perempuan,Engineer,42,5.663836135713904,6,88,80,3389,Obesitas,Insomnia,Sedang
+Perempuan,Engineer,40,4.502886648666346,4,108,99,3451,Obesitas,None,Tinggi
+Laki-Laki,Software Engineer/IT,40,5.076101531067183,3,91,71,6277,Normal,None,Sedang
+Laki-Laki,Akuntan,40,5.589063647373,9,116,81,8131,Kurus,Insomnia,Rendah
+Perempuan,Lainnya,28,7.41385355771912,6,183,65,3516,Kurus,None,Rendah
+Laki-Laki,Software Engineer/IT,45,4.737076360346791,6,38,101,4473,Obesitas,Insomnia,Tinggi
+Laki-Laki,Pelajar,17,7.638781779463617,9,231,71,7310,Obesitas,Insomnia,Rendah
+Perempuan,Software Engineer/IT,45,5.278168048288239,4,36,66,3517,Normal,None,Sedang
+Laki-Laki,Pekerja Swasta,26,6.5594694970192755,7,318,81,9275,Normal,Sleep Apnea,Rendah
+Laki-Laki,Mahasiswa,17,5.89419996942954,9,123,70,7117,Gemuk,Insomnia,Sedang
+Perempuan,Lainnya,45,8.028318928768101,8,279,84,5600,Gemuk,Sleep Apnea,Rendah
+Perempuan,Dokter/Tenaga kesehatan,27,4.260335010457922,4,199,82,8253,Kurus,Insomnia,Tinggi
+Laki-Laki,Pelajar,13,7.546759176091257,8,149,66,7508,Normal,Insomnia,Rendah
+Perempuan,Pekerja Swasta,31,5.633578741773746,8,147,85,7271,Normal,None,Rendah
+Laki-Laki,Pekerja Swasta,34,7.256373132883594,9,167,71,6816,Kurus,None,Rendah
+Perempuan,Tidak Bekerja,52,7.48211485649991,9,81,70,3175,Normal,None,Rendah
+Laki-Laki,Lainnya,51,8.11319644157178,9,134,89,7462,Gemuk,Insomnia,Rendah
+Perempuan,Pekerja Swasta,48,6.814226789700656,6,142,89,7064,Kurus,Insomnia,Rendah
+Laki-Laki,Guru,28,6.7219198245059495,6,344,87,7134,Obesitas,None,Rendah
+Perempuan,Pelajar,13,6.578321220169873,7,244,65,7426,Obesitas,None,Rendah
+Laki-Laki,Akuntan,31,7.427999210910091,7,57,83,8283,Obesitas,None,Rendah
+Laki-Laki,Engineer,31,3.9584732208245965,5,27,98,3493,Kurus,Restless Leg Syndrome,Tinggi
+Perempuan,Software Engineer/IT,32,5.374032492394898,3,58,81,7027,Kurus,Restless Leg Syndrome,Tinggi
+Perempuan,Pekerja Swasta,39,6.592220263539708,6,157,75,11307,Obesitas,None,Rendah
+Laki-Laki,Mahasiswa,20,6.462608530656827,8,86,79,3062,Normal,Insomnia,Sedang
+Laki-Laki,Pekerja Swasta,34,6.822849578488169,6,187,68,9278,Normal,Insomnia,Rendah
+Laki-Laki,Software Engineer/IT,39,3.7642614750418746,3,20,85,8460,Kurus,Insomnia,Tinggi
+Laki-Laki,Tidak Bekerja,44,7.51133470644654,6,96,84,3802,Obesitas,None,Rendah
+Perempuan,Lainnya,58,7.1060461651120015,8,202,85,3060,Obesitas,Restless Leg Syndrome,Rendah
+Laki-Laki,Pekerja Swasta,34,7.293995451785628,9,135,78,7200,Obesitas,None,Rendah
+Laki-Laki,Pelajar,13,6.570539785801672,6,110,73,4029,Gemuk,None,Rendah
+Laki-Laki,Software Engineer/IT,30,5.634138958787029,6,95,87,5942,Gemuk,None,Rendah
+Laki-Laki,Sopir,47,6.846997087689458,6,95,84,2494,Kurus,None,Rendah
+Laki-Laki,Akuntan,29,6.888616535366782,9,37,86,7853,Normal,Sleep Apnea,Rendah
+Perempuan,Lainnya,48,7.808663700334986,7,292,78,7729,Gemuk,Restless Leg Syndrome,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,26,7.241373189076418,7,216,87,6630,Normal,Restless Leg Syndrome,Sedang
+Laki-Laki,Guru,29,7.1896638428246264,8,236,79,9360,Gemuk,None,Rendah
+Perempuan,Tidak Bekerja,56,6.01853654131127,7,147,83,7236,Kurus,None,Rendah
+Laki-Laki,Pelajar,17,7.281166177510191,9,110,71,5687,Gemuk,None,Rendah
+Laki-Laki,Sopir,50,5.867912994480856,6,152,85,2192,Gemuk,Sleep Apnea,Rendah
+Perempuan,Pekerja Swasta,48,6.959079313971844,6,306,85,8463,Kurus,None,Rendah
+Laki-Laki,Software Engineer/IT,49,6.140876096559464,6,105,80,5472,Normal,None,Rendah
+Laki-Laki,Pekerja Swasta,28,7.538683373583176,7,246,66,10008,Gemuk,None,Rendah
+Perempuan,Sopir,38,7.237438134684139,8,177,80,2193,Normal,Sleep Apnea,Rendah
+Perempuan,Pekerja Swasta,29,6.388428510421889,9,319,84,8872,Normal,None,Rendah
+Laki-Laki,Software Engineer/IT,36,5.246394286445192,5,73,78,8951,Normal,None,Sedang
+Perempuan,Dokter/Tenaga kesehatan,51,4.84290062284007,6,165,90,6193,Gemuk,Narcolepsy,Sedang
+Laki-Laki,Lainnya,18,6.611941260298387,9,208,66,6575,Obesitas,None,Rendah
+Laki-Laki,Guru,30,8.699122023877061,7,394,84,9792,Obesitas,Sleep Apnea,Rendah
+Laki-Laki,Lainnya,23,5.691678126265212,7,206,81,6471,Kurus,None,Rendah
+Perempuan,Tidak Bekerja,52,7.97673577058901,7,278,85,4493,Normal,None,Rendah
+Perempuan,Lainnya,32,6.232718768672317,9,286,66,4629,Obesitas,None,Rendah
+Perempuan,Lainnya,31,5.892750070599247,9,130,66,6249,Gemuk,Restless Leg Syndrome,Rendah
+Perempuan,Mahasiswa,22,4.77373235691829,4,298,94,7290,Kurus,None,Tinggi
+Perempuan,Pelajar,17,7.569072704359954,9,205,85,3922,Normal,None,Rendah
+Perempuan,Akuntan,42,7.297069943911571,8,89,88,4363,Obesitas,None,Rendah
+Laki-Laki,Pelajar,16,7.363067840281401,9,50,69,5581,Obesitas,Sleep Apnea,Rendah
+Laki-Laki,Engineer,36,4.869570205490062,4,67,85,8336,Obesitas,None,Sedang
+Laki-Laki,Guru,28,6.8602241518136315,9,176,70,8378,Obesitas,None,Rendah
+Laki-Laki,Software Engineer/IT,37,7.25956783916648,9,32,81,5850,Kurus,Sleep Apnea,Sedang
+Laki-Laki,Engineer,43,4.358957394461385,5,49,95,5850,Normal,Sleep Apnea,Tinggi
+Laki-Laki,Guru,39,5.87143887818314,8,306,75,9426,Kurus,None,Rendah
+Laki-Laki,Tidak Bekerja,35,7.802024455349544,6,117,83,5730,Gemuk,None,Rendah
+Laki-Laki,Pekerja Swasta,41,7.749134164604353,8,209,66,8587,Kurus,None,Rendah
+Perempuan,Engineer,42,5.459122129720262,6,69,68,8877,Normal,None,Sedang
+Laki-Laki,Pekerja Swasta,35,6.7404710436137,7,254,87,11841,Kurus,Insomnia,Rendah
+Perempuan,Sopir,47,5.346908338649664,3,108,89,3000,Gemuk,Sleep Apnea,Tinggi
+Perempuan,Pelajar,16,5.597592470028087,7,263,82,7188,Obesitas,None,Rendah
+Perempuan,Mahasiswa,24,4.988670146331226,3,168,90,3206,Obesitas,None,Sedang
+Perempuan,Software Engineer/IT,24,5.650929765080868,6,96,66,3804,Obesitas,None,Rendah
+Perempuan,Software Engineer/IT,47,5.40757827365033,5,91,76,6882,Kurus,Sleep Apnea,Tinggi
+Perempuan,Guru,47,6.975522485625314,9,243,78,10925,Kurus,None,Rendah
+Laki-Laki,Lainnya,43,6.117546138001169,6,264,88,6327,Gemuk,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,29,5.502532190430385,8,106,72,4230,Normal,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,52,5.956275210089965,8,102,87,8040,Normal,None,Rendah
+Perempuan,Engineer,35,4.766972639592074,6,77,81,3762,Obesitas,None,Sedang
+Perempuan,Tidak Bekerja,48,6.64007542059794,9,64,69,6155,Kurus,None,Rendah
+Perempuan,Guru,29,5.26800806052799,6,209,72,11212,Normal,Insomnia,Sedang
+Perempuan,Akuntan,49,6.3834658822944395,6,55,77,7131,Obesitas,Insomnia,Rendah
+Perempuan,Mahasiswa,24,4.908920125805784,5,168,90,5011,Kurus,None,Sedang
+Laki-Laki,Software Engineer/IT,31,5.0772536938889195,6,43,67,6183,Kurus,Insomnia,Sedang
+Perempuan,Pelajar,14,5.732725507582817,6,138,80,3529,Kurus,None,Rendah
+Perempuan,Tidak Bekerja,31,4.71023922439237,5,112,102,7774,Kurus,None,Tinggi
+Perempuan,Guru,41,6.814894459018202,6,307,73,6446,Gemuk,None,Rendah
+Perempuan,Akuntan,46,6.483149953059257,8,67,82,5959,Gemuk,Narcolepsy,Rendah
+Perempuan,Pekerja Swasta,29,7.035755314407182,6,287,78,7630,Gemuk,None,Rendah
+Perempuan,Guru,46,5.670403025669028,6,259,70,9262,Kurus,None,Rendah
+Laki-Laki,Engineer,49,3.5,6,41,85,5294,Normal,None,Sedang
+Laki-Laki,Engineer,31,5.0964985793555595,5,78,76,8296,Gemuk,None,Sedang
+Laki-Laki,Sopir,54,6.135402482483611,9,176,86,4435,Normal,Sleep Apnea,Rendah
+Laki-Laki,Mahasiswa,17,3.9652489968778974,6,293,92,3336,Kurus,Insomnia,Tinggi
+Laki-Laki,Pelajar,14,6.92788302105831,8,267,79,5746,Kurus,None,Rendah
+Perempuan,Pekerja Swasta,37,7.3172311354988135,8,101,86,6721,Gemuk,None,Rendah
+Perempuan,Mahasiswa,21,5.126871060005929,5,262,85,4647,Gemuk,Narcolepsy,Tinggi
+Laki-Laki,Dokter/Tenaga kesehatan,39,6.782051783020039,6,229,74,6435,Obesitas,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,54,3.632709648401129,4,160,80,4067,Obesitas,Sleep Apnea,Tinggi
+Perempuan,Pekerja Swasta,36,8.352226984784998,9,336,78,11112,Gemuk,None,Rendah
+Laki-Laki,Pelajar,15,6.394988427803767,8,152,75,4504,Kurus,Insomnia,Rendah
+Laki-Laki,Sopir,32,7.257149216862572,8,105,70,2341,Kurus,Sleep Apnea,Rendah
+Perempuan,Engineer,43,5.102599470320899,5,30,88,3816,Gemuk,Narcolepsy,Tinggi
+Perempuan,Guru,40,6.37828796948162,8,255,81,7029,Obesitas,None,Rendah
+Laki-Laki,Mahasiswa,22,4.58860733741734,5,213,92,3307,Kurus,None,Tinggi
+Perempuan,Dokter/Tenaga kesehatan,47,6.064240446590202,9,287,83,8305,Obesitas,Insomnia,Sedang
+Laki-Laki,Guru,48,6.817239423552073,9,307,82,10005,Gemuk,Sleep Apnea,Rendah
+Laki-Laki,Guru,33,7.006730672451069,8,241,77,6536,Normal,None,Rendah
+Perempuan,Guru,43,7.885395064892134,9,109,83,10247,Gemuk,None,Rendah
+Laki-Laki,Pelajar,15,7.49966661748806,9,154,85,8806,Normal,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,36,5.083872006093869,5,161,65,4269,Gemuk,Insomnia,Tinggi
+Perempuan,Tidak Bekerja,37,7.3345340609803795,6,133,81,3627,Kurus,Insomnia,Rendah
+Laki-Laki,Pelajar,16,6.743601928820693,7,159,84,3974,Obesitas,None,Rendah
+Laki-Laki,Pekerja Swasta,47,5.134431522474633,3,169,81,10970,Gemuk,Narcolepsy,Tinggi
+Laki-Laki,Dokter/Tenaga kesehatan,51,6.827534921834795,8,89,82,5185,Obesitas,Narcolepsy,Sedang
+Laki-Laki,Akuntan,32,7.528900389495005,6,83,69,6308,Obesitas,Sleep Apnea,Rendah
+Laki-Laki,Lainnya,54,8.164754649728216,9,100,75,5011,Normal,Insomnia,Rendah
+Laki-Laki,Lainnya,24,7.341906488353235,8,241,86,3731,Gemuk,None,Rendah
+Perempuan,Tidak Bekerja,37,6.282907721479509,8,101,89,4611,Obesitas,None,Rendah
+Perempuan,Sopir,39,5.58013653891368,6,114,89,5262,Kurus,None,Rendah
+Laki-Laki,Pelajar,15,5.641552788274175,8,66,81,5037,Normal,Insomnia,Rendah
+Laki-Laki,Pelajar,17,5.542593633398308,7,212,78,4262,Normal,Insomnia,Rendah
+Laki-Laki,Lainnya,29,5.117232470274121,5,109,70,8077,Kurus,Sleep Apnea,Tinggi
+Perempuan,Mahasiswa,18,4.989183379853593,5,54,99,7485,Normal,Insomnia,Tinggi
+Laki-Laki,Mahasiswa,20,6.678772272053682,6,184,76,5934,Gemuk,None,Rendah
+Perempuan,Engineer,38,5.699268452372754,8,38,84,4635,Obesitas,None,Rendah
+Laki-Laki,Guru,45,5.39478289780043,5,149,65,8402,Normal,Restless Leg Syndrome,Tinggi
+Perempuan,Tidak Bekerja,30,8.041854829766052,6,161,79,8870,Gemuk,Insomnia,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,37,5.379255260738727,4,80,67,3757,Gemuk,Narcolepsy,Tinggi
+Laki-Laki,Pekerja Swasta,28,5.434424405889356,3,363,71,9575,Normal,None,Sedang
+Perempuan,Pekerja Swasta,37,8.11800888104057,7,296,85,8780,Gemuk,Restless Leg Syndrome,Rendah
+Perempuan,Akuntan,26,6.2945708581640485,7,25,88,4657,Obesitas,Insomnia,Rendah
+Perempuan,Akuntan,27,7.389208955734082,9,115,73,4764,Obesitas,None,Rendah
+Perempuan,Guru,48,6.374061457850256,8,205,75,10906,Gemuk,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,41,4.608893631528187,4,297,85,6362,Normal,None,Sedang
+Laki-Laki,Akuntan,32,7.951518438491976,6,22,73,5123,Normal,None,Rendah
+Perempuan,Pelajar,15,5.6361726106172165,8,165,87,7125,Kurus,None,Rendah
+Perempuan,Guru,37,7.315151280058108,8,124,74,6717,Normal,None,Rendah
+Laki-Laki,Akuntan,30,6.278719858050809,8,30,85,7780,Obesitas,Narcolepsy,Rendah
+Laki-Laki,Mahasiswa,20,5.120021360569348,3,91,82,6066,Gemuk,Sleep Apnea,Tinggi
+Perempuan,Mahasiswa,19,5.358144419463473,4,234,76,7586,Normal,Narcolepsy,Tinggi
+Laki-Laki,Dokter/Tenaga kesehatan,31,4.970805484350255,4,179,94,4902,Obesitas,None,Tinggi
+Perempuan,Lainnya,33,6.170007385785353,9,262,72,8956,Obesitas,Sleep Apnea,Rendah
+Laki-Laki,Software Engineer/IT,36,4.446044523562758,6,49,102,8901,Obesitas,None,Sedang
+Laki-Laki,Sopir,53,4.961456179156028,4,68,92,2617,Gemuk,Insomnia,Tinggi
+Perempuan,Akuntan,41,5.3318517660851485,3,39,89,7933,Normal,Narcolepsy,Tinggi
+Laki-Laki,Mahasiswa,21,5.55101273864671,8,264,66,6498,Obesitas,None,Rendah
+Laki-Laki,Software Engineer/IT,41,6.268552459004722,9,55,73,8669,Gemuk,Insomnia,Sedang
+Laki-Laki,Pekerja Swasta,41,7.680579900825231,7,104,84,7878,Normal,None,Rendah
+Laki-Laki,Tidak Bekerja,20,7.269928291340542,6,93,66,8929,Gemuk,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,43,4.929342108130715,5,234,100,8308,Kurus,None,Tinggi
+Perempuan,Mahasiswa,19,4.4722739036504535,6,187,81,5363,Obesitas,None,Sedang
+Perempuan,Akuntan,42,5.296995073062597,5,104,68,6398,Obesitas,Sleep Apnea,Tinggi
+Perempuan,Pelajar,13,6.321504289712299,8,141,65,7654,Gemuk,Insomnia,Rendah
+Perempuan,Mahasiswa,18,6.020318870716051,9,244,74,5842,Kurus,None,Rendah
+Laki-Laki,Mahasiswa,20,5.660980255454806,7,79,84,6867,Normal,None,Rendah
+Laki-Laki,Tidak Bekerja,56,7.844444183654608,7,91,79,7516,Normal,None,Rendah
+Perempuan,Pekerja Swasta,41,5.658074683182029,7,382,73,10431,Kurus,Narcolepsy,Rendah
+Laki-Laki,Mahasiswa,20,4.965672363387287,3,59,104,6809,Obesitas,None,Tinggi
+Perempuan,Mahasiswa,17,3.679353701510898,5,173,83,6479,Gemuk,None,Sedang
+Laki-Laki,Pekerja Swasta,35,7.930375628388039,6,255,84,8172,Normal,Sleep Apnea,Rendah
+Perempuan,Sopir,42,5.5808380581660275,9,191,66,3151,Obesitas,None,Rendah
+Laki-Laki,Software Engineer/IT,25,4.026285177764537,3,55,99,3194,Gemuk,Insomnia,Tinggi
+Laki-Laki,Lainnya,21,7.5867592255144904,9,198,72,8874,Normal,None,Rendah
+Perempuan,Software Engineer/IT,33,6.232025683871566,7,80,71,6629,Kurus,Insomnia,Sedang
+Laki-Laki,Pekerja Swasta,43,5.678965479546901,8,143,66,8156,Obesitas,None,Rendah
+Perempuan,Lainnya,30,5.975353309492648,8,159,86,5237,Kurus,None,Rendah
+Laki-Laki,Lainnya,36,8.019898520994946,8,182,73,3325,Normal,None,Rendah
+Laki-Laki,Mahasiswa,21,4.9509124250254075,6,136,90,7078,Kurus,None,Sedang
+Laki-Laki,Software Engineer/IT,47,3.5,6,118,99,4581,Normal,None,Sedang
+Laki-Laki,Sopir,39,5.878903311534206,9,119,72,4076,Gemuk,None,Rendah
+Laki-Laki,Engineer,26,3.6945770497868144,5,95,99,4644,Obesitas,Insomnia,Tinggi
+Perempuan,Engineer,43,5.843609803263528,6,105,84,5158,Gemuk,None,Rendah
+Perempuan,Engineer,29,6.177365144272102,9,91,74,3857,Gemuk,Insomnia,Sedang
+Laki-Laki,Lainnya,29,6.0320270238563,8,289,71,7875,Normal,None,Rendah
+Laki-Laki,Lainnya,42,6.876755810144016,7,204,75,5853,Obesitas,None,Rendah
+Perempuan,Software Engineer/IT,35,6.652007946883009,9,84,67,8351,Normal,None,Rendah
+Laki-Laki,Guru,28,7.780479732041045,8,253,70,11997,Kurus,Narcolepsy,Rendah
+Perempuan,Sopir,38,6.320277410971096,6,138,86,5637,Obesitas,Narcolepsy,Rendah
+Perempuan,Lainnya,48,6.957945471164893,6,56,78,8753,Kurus,None,Rendah
+Laki-Laki,Akuntan,34,6.996222582919309,8,76,89,4077,Obesitas,None,Rendah
+Laki-Laki,Engineer,49,4.516948603135088,3,86,95,4773,Kurus,Restless Leg Syndrome,Tinggi
+Perempuan,Guru,46,5.185496751918898,5,280,86,6243,Gemuk,Restless Leg Syndrome,Tinggi
+Perempuan,Pekerja Swasta,31,5.580097247198939,8,377,81,9793,Normal,Insomnia,Rendah
+Perempuan,Pekerja Swasta,28,5.902864427752732,8,260,65,11867,Obesitas,Restless Leg Syndrome,Rendah
+Laki-Laki,Pelajar,16,6.858283785534109,8,295,68,5118,Kurus,None,Rendah
+Perempuan,Engineer,29,6.184720339485847,7,62,78,7472,Kurus,Restless Leg Syndrome,Sedang
+Perempuan,Engineer,36,4.8488420095534055,5,78,83,7516,Normal,Sleep Apnea,Tinggi
+Perempuan,Tidak Bekerja,55,5.510354791383037,7,252,66,5155,Normal,None,Rendah
+Perempuan,Tidak Bekerja,23,6.810735413660141,6,50,87,8209,Obesitas,Insomnia,Rendah
+Laki-Laki,Guru,45,7.1923778505500415,8,353,69,11661,Normal,None,Rendah
+Perempuan,Sopir,36,3.5,4,143,86,2904,Gemuk,None,Sedang
+Laki-Laki,Pelajar,15,6.642549890598819,9,280,85,3171,Gemuk,Sleep Apnea,Rendah
+Laki-Laki,Lainnya,34,5.837094203827547,9,215,69,4209,Gemuk,None,Rendah
+Perempuan,Tidak Bekerja,27,7.093256766933132,6,147,88,4473,Normal,None,Rendah
+Perempuan,Pekerja Swasta,44,7.887513035816207,6,184,87,11882,Gemuk,None,Rendah
+Laki-Laki,Engineer,44,4.972706709075799,4,51,84,5774,Obesitas,None,Sedang
+Laki-Laki,Lainnya,26,6.783345857093304,8,88,79,3924,Gemuk,Sleep Apnea,Rendah
+Laki-Laki,Tidak Bekerja,44,7.299446179610603,9,160,70,3588,Obesitas,None,Rendah
+Laki-Laki,Guru,44,5.496269177735382,4,274,68,7714,Obesitas,Sleep Apnea,Tinggi
+Laki-Laki,Akuntan,37,7.712110239566991,9,97,77,4016,Normal,None,Rendah
+Laki-Laki,Mahasiswa,17,5.441589049164048,4,201,81,4451,Obesitas,Sleep Apnea,Tinggi
+Perempuan,Guru,45,7.441897838356388,6,287,78,11487,Kurus,None,Rendah
+Laki-Laki,Akuntan,32,6.728844214707552,7,88,75,6096,Gemuk,Insomnia,Rendah
+Perempuan,Mahasiswa,19,4.409184614057605,5,186,87,7563,Normal,None,Sedang
+Perempuan,Pekerja Swasta,23,8.393150854082545,9,105,80,11911,Kurus,Narcolepsy,Rendah
+Laki-Laki,Sopir,49,6.138131706402721,7,115,74,4038,Gemuk,Insomnia,Rendah
+Laki-Laki,Mahasiswa,23,4.877809420777498,3,232,90,8266,Normal,None,Sedang
+Laki-Laki,Software Engineer/IT,34,4.898572645750774,5,62,102,6734,Normal,Sleep Apnea,Tinggi
+Perempuan,Akuntan,49,5.564781006904309,9,79,65,5962,Kurus,None,Rendah
+Laki-Laki,Pelajar,17,6.083998638853206,8,217,80,7389,Obesitas,None,Rendah
+Perempuan,Software Engineer/IT,43,5.63951515028881,9,47,80,7514,Obesitas,Restless Leg Syndrome,Sedang
+Laki-Laki,Akuntan,44,5.2429696345082375,3,44,73,5112,Obesitas,Restless Leg Syndrome,Tinggi
+Laki-Laki,Akuntan,32,8.494948190669955,8,42,77,3490,Kurus,Narcolepsy,Rendah
+Perempuan,Sopir,49,5.383547654698953,6,137,83,3326,Gemuk,Sleep Apnea,Sedang
+Laki-Laki,Mahasiswa,24,4.497071030662558,6,140,85,4370,Kurus,None,Sedang
+Perempuan,Sopir,50,4.901908706563984,3,136,99,4148,Kurus,None,Tinggi
+Laki-Laki,Pekerja Swasta,23,6.835239132631812,6,157,82,6296,Kurus,None,Rendah
+Laki-Laki,Software Engineer/IT,27,5.351333700499739,6,22,87,4378,Normal,Sleep Apnea,Sedang
+Perempuan,Pelajar,16,6.475904642625632,6,137,77,4058,Kurus,None,Rendah
+Perempuan,Pelajar,16,7.005136703008957,9,275,83,7818,Gemuk,None,Rendah
+Laki-Laki,Pekerja Swasta,22,5.919071710280845,7,335,72,7462,Kurus,Restless Leg Syndrome,Rendah
+Perempuan,Software Engineer/IT,42,6.836294001715409,9,58,74,4033,Normal,None,Rendah
+Laki-Laki,Guru,41,5.699394482399992,6,114,68,10286,Kurus,None,Rendah
+Perempuan,Tidak Bekerja,20,6.02175007893282,6,101,69,6332,Gemuk,None,Rendah
+Perempuan,Mahasiswa,21,4.3319434239190375,3,53,89,6260,Gemuk,Insomnia,Tinggi
+Perempuan,Pekerja Swasta,42,5.1680900425972585,6,172,84,6198,Obesitas,Narcolepsy,Sedang
+Perempuan,Akuntan,28,5.84725046852372,9,83,71,4174,Gemuk,Restless Leg Syndrome,Rendah
+Perempuan,Sopir,47,5.828282433403779,9,179,89,5084,Normal,None,Rendah
+Perempuan,Akuntan,27,6.645225554336593,8,77,67,7689,Obesitas,Insomnia,Rendah
+Laki-Laki,Sopir,43,6.821454429253405,9,154,68,5086,Gemuk,None,Rendah
+Laki-Laki,Akuntan,35,6.841054786389389,6,102,70,8731,Kurus,Restless Leg Syndrome,Rendah
+Laki-Laki,Pekerja Swasta,37,5.909037986703187,9,309,80,7577,Kurus,None,Rendah
+Perempuan,Akuntan,48,6.768493150994387,7,53,68,6992,Gemuk,None,Rendah
+Laki-Laki,Software Engineer/IT,46,5.422418074980707,5,45,83,6553,Normal,Sleep Apnea,Tinggi
+Laki-Laki,Engineer,47,4.977448586756967,6,40,101,4207,Obesitas,Insomnia,Tinggi
+Perempuan,Engineer,41,6.057889919567971,8,28,77,6968,Obesitas,None,Rendah
+Laki-Laki,Software Engineer/IT,25,4.736539847833175,5,22,101,3615,Gemuk,None,Tinggi
+Laki-Laki,Software Engineer/IT,28,4.404363097293465,5,61,100,3689,Kurus,None,Tinggi
+Perempuan,Lainnya,33,6.445823129627244,8,225,69,4583,Gemuk,None,Rendah
+Laki-Laki,Engineer,41,6.781505513547097,6,50,81,5939,Normal,None,Rendah
+Laki-Laki,Mahasiswa,22,5.075145889646907,4,291,79,6150,Normal,None,Sedang
+Laki-Laki,Dokter/Tenaga kesehatan,47,4.566943264741264,5,254,88,3983,Obesitas,None,Sedang
+Perempuan,Dokter/Tenaga kesehatan,41,4.630463436962976,3,50,81,8565,Kurus,Insomnia,Tinggi
+Laki-Laki,Mahasiswa,18,6.110109927715257,8,241,89,7645,Normal,Sleep Apnea,Sedang
+Perempuan,Mahasiswa,17,5.173476924502143,3,255,89,6639,Kurus,None,Sedang
+Perempuan,Sopir,46,6.510227645169607,7,177,81,2938,Gemuk,None,Rendah
+Laki-Laki,Mahasiswa,20,4.912167458914485,3,216,81,3861,Kurus,None,Sedang
+Perempuan,Sopir,29,5.771661664700558,6,115,73,5946,Normal,None,Rendah
+Perempuan,Software Engineer/IT,23,5.795847286024241,8,48,70,5298,Gemuk,Sleep Apnea,Sedang
+Perempuan,Pelajar,13,5.867939887272204,6,131,75,5106,Normal,None,Rendah
+Laki-Laki,Pekerja Swasta,44,7.796357812458621,9,287,70,8365,Normal,Insomnia,Rendah
+Laki-Laki,Tidak Bekerja,40,6.704160905137507,7,231,77,3228,Normal,None,Rendah
+Perempuan,Pelajar,14,6.391586763352325,8,231,83,8917,Obesitas,None,Rendah
+Perempuan,Engineer,28,5.557665848613588,9,89,86,6577,Kurus,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,42,5.291126396841118,5,78,85,5521,Gemuk,Narcolepsy,Tinggi
+Perempuan,Tidak Bekerja,22,7.701642368313744,7,121,65,3240,Gemuk,Insomnia,Rendah
+Perempuan,Akuntan,40,6.352186245453313,7,82,89,3950,Normal,Insomnia,Rendah
+Perempuan,Software Engineer/IT,32,5.287265723998206,3,61,66,8662,Gemuk,Narcolepsy,Tinggi
+Perempuan,Tidak Bekerja,33,7.624409287811981,7,191,87,8080,Normal,None,Rendah
+Laki-Laki,Engineer,45,4.53140889733163,4,54,97,4916,Kurus,Sleep Apnea,Tinggi
+Laki-Laki,Software Engineer/IT,26,4.342602552059981,3,70,80,4551,Normal,Insomnia,Tinggi
+Laki-Laki,Guru,47,8.21287979263397,7,291,75,9960,Obesitas,None,Rendah
+Perempuan,Sopir,31,6.068637048427715,9,128,66,4861,Normal,None,Rendah
+Perempuan,Akuntan,40,5.95926705820294,6,31,70,8269,Kurus,None,Rendah
+Laki-Laki,Software Engineer/IT,36,5.791166726616651,6,77,70,3901,Gemuk,None,Rendah
+Laki-Laki,Tidak Bekerja,29,6.455464529348328,6,104,89,6140,Normal,Insomnia,Rendah
+Laki-Laki,Pelajar,17,6.688643948352647,7,84,79,8974,Kurus,None,Rendah
+Laki-Laki,Pekerja Swasta,44,7.447416304361751,8,181,75,7926,Normal,None,Rendah
+Perempuan,Dokter/Tenaga kesehatan,30,5.733839015444593,8,59,71,6161,Kurus,None,Rendah
+Perempuan,Pelajar,13,6.247109170313335,7,100,76,7151,Gemuk,None,Rendah
+Perempuan,Lainnya,44,6.161189906989819,6,113,78,5234,Gemuk,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,42,5.037646463786112,5,237,86,5494,Normal,None,Sedang
+Perempuan,Pekerja Swasta,26,7.520972867409367,9,216,70,10136,Normal,Sleep Apnea,Rendah
+Perempuan,Guru,22,6.7936595130675,7,236,68,11392,Normal,Insomnia,Rendah
+Perempuan,Guru,47,6.60595137928878,8,248,82,10790,Kurus,Insomnia,Rendah
+Laki-Laki,Pelajar,14,5.965192082423787,6,131,81,5120,Gemuk,None,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,42,6.155423566057953,8,197,88,7654,Kurus,None,Rendah
+Perempuan,Lainnya,31,7.167474017076053,7,229,89,4177,Kurus,Narcolepsy,Rendah
+Perempuan,Mahasiswa,24,5.051553527457134,3,180,66,5857,Kurus,None,Sedang
+Perempuan,Pelajar,15,7.836016465362372,8,249,84,6701,Obesitas,None,Rendah
+Perempuan,Guru,43,6.60287136708277,7,228,81,11237,Obesitas,None,Rendah
+Laki-Laki,Akuntan,49,6.450129657314796,8,97,75,5713,Kurus,Insomnia,Rendah
+Laki-Laki,Tidak Bekerja,36,8.916441848037007,8,244,84,3067,Normal,None,Rendah
+Perempuan,Pelajar,16,6.838116917690688,7,265,66,5795,Obesitas,Insomnia,Rendah
+Laki-Laki,Dokter/Tenaga kesehatan,32,5.739372146000037,7,283,73,4102,Normal,Narcolepsy,Sedang
+Perempuan,Mahasiswa,20,6.826247031185024,9,149,78,5831,Kurus,Narcolepsy,Sedang
+Laki-Laki,Software Engineer/IT,34,5.241966141411808,6,119,86,6089,Normal,Narcolepsy,Sedang
